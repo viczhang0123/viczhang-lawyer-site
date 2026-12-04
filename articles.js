@@ -16,17 +16,17 @@ const ARTICLES = [
 {
   title: "2026年刑事诉讼法修正草案改了什么？ 55项对照与刑辩实务启示",
   date: "2026-12-02",
-  url: "https://mp.weixin.qq.com/s/https://mp.weixin.qq.com/s/M8sk43mo3v33i8tM6DKNkQ"
-},
+  url: https://mp.weixin.qq.com/s/M8sk43mo3v33i8tM6DKNkQ
+     },
 {
   title: "成功案例分享|被执行人名下无财产，如何推动拒执罪刑事立案？",
   date: "2026-10-15",
-  url: "https://mp.weixin.qq.com/s/https://mp.weixin.qq.com/s/0Y788djbcppZHERcUBSS_Q"
+  url: "https://mp.weixin.qq.com/s/0Y788djbcppZHERcUBSS_Q"
 },
 {
   title: "找公司陪标，就一定构成串通投标罪吗？",
   date: "2026-9-10",
-  url: "https://mp.weixin.qq.com/s//https://mp.weixin.qq.com/s/DwbmUn5iiz7SdCZBrJHsfA"
+  url: 	"https://mp.weixin.qq.com/s/DwbmUn5iiz7SdCZBrJHsfA"
 },
   { title: "公司是你的，公司的钱却不是你的。聊一聊职务侵占那些事儿",
     desc:  "企业家刑事风险 · 职务侵占罪解析",
