@@ -16,7 +16,7 @@ const ARTICLES = [
 {
   title: "2026年刑事诉讼法修正草案改了什么？ 55项对照与刑辩实务启示",
   date: "2026-12-02",
-  url: https://mp.weixin.qq.com/s/M8sk43mo3v33i8tM6DKNkQ
+     url: "https://mp.weixin.qq.com/s/M8sk43mo3v33i8tM6DKNkQ"
      },
 {
   title: "成功案例分享|被执行人名下无财产，如何推动拒执罪刑事立案？",
